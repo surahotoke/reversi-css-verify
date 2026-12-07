@@ -1,0 +1,13 @@
+K=46 式1 cadical195: 担当 2/4、11 通り（全 45 通り）
+[ 3/45] d4 e4 d5 e5 = P P P E: UNSAT     34.1s  (累計    34.2s)
+[ 7/45] d4 e4 d5 e5 = P P E P: UNSAT     33.8s  (累計    68.0s)
+[11/45] d4 e4 d5 e5 = P O P E: UNSAT     57.6s  (累計   125.6s)
+[15/45] d4 e4 d5 e5 = P O E P: UNSAT     90.9s  (累計   216.5s)
+[19/45] d4 e4 d5 e5 = P E P E: UNSAT    101.8s  (累計   318.2s)
+[23/45] d4 e4 d5 e5 = P E E O: UNSAT    151.5s  (累計   469.8s)
+[27/45] d4 e4 d5 e5 = O P O O: UNSAT     81.4s  (累計   551.2s)
+[31/45] d4 e4 d5 e5 = O O P E: UNSAT     81.9s  (累計   633.1s)
+[35/45] d4 e4 d5 e5 = O O E E: UNSAT    228.8s  (累計   861.8s)
+[39/45] d4 e4 d5 e5 = O E E E: UNSAT    346.3s  (累計  1208.1s)
+[43/45] d4 e4 d5 e5 = E O O E: UNSAT    384.1s  (累計  1592.2s)
+結論: 担当 2 の場合はすべて UNSAT 合計 1592.2s
