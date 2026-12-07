@@ -1,0 +1,15 @@
+vars 1424 clauses 4261
+K 36 UNSAT time 130.6
+vars 2048 clauses 3884
+K 36 UNSAT time 470.9
+K 36 solver glucose4 free UNSAT time 542.3
+K 35 solver cadical195 center UNSAT time 8.6
+K 34 solver cadical195 center SAT time 1.3
+EEEEEEEE
+POOEEOOP
+EPOEEPPO
+EOPPOEOE
+EOPOPEEE
+EOEOEOPP
+EEEEEPOE
+EOPOEEEE
